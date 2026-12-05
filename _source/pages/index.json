@@ -1,0 +1,737 @@
+{
+  "url": "https://www.retreat-namibia.com/",
+  "title": "Start | Mindful Men",
+  "meta_description": null,
+  "meta_robots": null,
+  "canonical": "https://www.retreat-namibia.com",
+  "lang": "de",
+  "og": {
+    "og:title": "Start | Mindful Men",
+    "og:url": "https://www.retreat-namibia.com",
+    "og:site_name": "Mindful Men",
+    "og:type": "website"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Start | Mindful Men"
+  },
+  "hreflang": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org/",
+      "@type": "WebSite",
+      "name": "Mindful Men",
+      "url": "https://www.retreat-namibia.com"
+    }
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "text": "Mindful Men"
+    },
+    {
+      "tag": "li",
+      "text": "Start"
+    },
+    {
+      "tag": "p",
+      "text": "Start"
+    },
+    {
+      "tag": "li",
+      "text": "Willkommen"
+    },
+    {
+      "tag": "p",
+      "text": "Willkommen"
+    },
+    {
+      "tag": "li",
+      "text": "Veranstaltungen"
+    },
+    {
+      "tag": "p",
+      "text": "Veranstaltungen"
+    },
+    {
+      "tag": "li",
+      "text": "Über uns"
+    },
+    {
+      "tag": "p",
+      "text": "Über uns"
+    },
+    {
+      "tag": "li",
+      "text": "Kontakt"
+    },
+    {
+      "tag": "p",
+      "text": "Kontakt"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "p",
+      "text": "More"
+    },
+    {
+      "tag": "p",
+      "text": "Executive Retreat Namibia"
+    },
+    {
+      "tag": "p",
+      "text": "Selbstführung. Klarheit. Orientierung."
+    },
+    {
+      "tag": "h1",
+      "text": "​"
+    },
+    {
+      "tag": "h2",
+      "text": "Ein moderierter Entwicklungsprozess für Menschen in unternehmerischer und gesellschaftlicher Verantwortung"
+    },
+    {
+      "tag": "h2",
+      "text": "Wer bin ich jenseits meiner Rollen?"
+    },
+    {
+      "tag": "p",
+      "text": "Im Laufe eines Lebens entstehen viele Strukturen: Rollen, Verpflichtungen, Routinen. Vieles davon ist sinnvoll. Manches wird einfach fortgeführt."
+    },
+    {
+      "tag": "p",
+      "text": "​"
+    },
+    {
+      "tag": "p",
+      "text": "Irgendwann stellt sich die Frage, was davon wirklich wesentlich ist – auch jenseits von Funktion, Erfolg, Besitz und Erwartungen. Wie fühlt sich das eigene Leben innerlich stimmig an?"
+    },
+    {
+      "tag": "p",
+      "text": "​ Nicht als Rückzug, sondern als Grundlage für klare Entscheidungen. Nicht zwingend, um etwas völlig Neues zu beginnen. Sondern oft, um das Bestehende bewusster zu führen."
+    },
+    {
+      "tag": "h5",
+      "text": "Warum Namibia?"
+    },
+    {
+      "tag": "p",
+      "text": "Weil bestimmte Fragen Abstand brauchen."
+    },
+    {
+      "tag": "p",
+      "text": "Im Alltag bewegen wir uns in dichten Strukturen: Organisationen, Rollen, Erwartungen, permanente Kommunikation."
+    },
+    {
+      "tag": "p",
+      "text": "Die Wüstenlandschaft Namibias schafft einen Gegenpol: Reduktion statt Reizüberflutung, Weite statt Verdichtung."
+    },
+    {
+      "tag": "p",
+      "text": "Diese Umgebung unterstützt eine Form von Aufmerksamkeit, in der Wahrnehmung klarer wird, Perspektiven sich erweitern und Entscheidungen bewusster getroffen werden können."
+    },
+    {
+      "tag": "h2",
+      "text": "Ein moderierter Prozess auf 4 Ebenen"
+    },
+    {
+      "tag": "p",
+      "text": "Das Retreat ist kein klassisches Seminar, sondern ein moderierter Entwicklungsprozess."
+    },
+    {
+      "tag": "p",
+      "text": "Im Zentrum steht die Fähigkeit, eigene Wahrnehmung zu schärfen, innere Prozesse zu verstehen und daraus klare Entscheidungen abzuleiten."
+    },
+    {
+      "tag": "p",
+      "text": "Unser Ansatz nutzt dabei ein Koordinatensystem mit 4 Ebenen:"
+    },
+    {
+      "tag": "li",
+      "text": "Innere Welt: Wahrnehmung, Emotion, Selbstführung."
+    },
+    {
+      "tag": "p",
+      "text": "Innere Welt: Wahrnehmung, Emotion, Selbstführung."
+    },
+    {
+      "tag": "li",
+      "text": "Beziehung: Interaktion, Konflikt, Perspektive."
+    },
+    {
+      "tag": "p",
+      "text": "Beziehung: Interaktion, Konflikt, Perspektive."
+    },
+    {
+      "tag": "li",
+      "text": "System: Rolle, Verantwortung, Dynamik."
+    },
+    {
+      "tag": "p",
+      "text": "System: Rolle, Verantwortung, Dynamik."
+    },
+    {
+      "tag": "li",
+      "text": "Kontext: Wirtschaftliche und organisatorische Rahmenbedingungen."
+    },
+    {
+      "tag": "p",
+      "text": "Kontext: Wirtschaftliche und organisatorische Rahmenbedingungen."
+    },
+    {
+      "tag": "p",
+      "text": "Mindfulness:"
+    },
+    {
+      "tag": "p",
+      "text": "Wir lernen, innere Prozesse präzise wahrzunehmen, bewusst zu regulieren, um zwischen Identifikation und Distanz navigieren zu können. Sie bildet die Grundlage für die Arbeit auf allen vier Ebenen und ermöglicht Klarheit im Denken, Stabilität im Handeln und einen verantwortlichen Umgang mit sich selbst, mit Beziehungen, Rolle, Macht und Einfluss."
+    },
+    {
+      "tag": "p",
+      "text": "​Für die gemeinsame wie auch individuelle Entwicklungsarbeit nutzen wir moderierte Gruppenprozesse, Dyaden und Triaden, strukturierte Reflexion, Einzelcoachings und Peer-Austausch"
+    },
+    {
+      "tag": "button",
+      "text": "Kontakt aufnehmen"
+    },
+    {
+      "tag": "h2",
+      "text": "Der Teilnehmerkreis"
+    },
+    {
+      "tag": "p",
+      "text": "Das Retreat richtet sich an Unternehmer, Führungskräfte, Berater und ganz grundlegend an Verantwortungsträger aus Wirtschaft, Politik und Gesellschaft."
+    },
+    {
+      "tag": "p",
+      "text": "Die Gruppe ist bewusst klein und vertraulich gehalten."
+    },
+    {
+      "tag": "button",
+      "text": "Start Now"
+    },
+    {
+      "tag": "h1",
+      "text": "Warum ein reines Männerretreat?"
+    },
+    {
+      "tag": "p",
+      "text": "Die Themen dieses Prozesses betreffen Menschen aller Geschlechter."
+    },
+    {
+      "tag": "p",
+      "text": "Dabei sind Männer oft stärker über ihre Wirksamkeit im Außen und ihre Funktionen identifiziert. Diese Form der Rollenidentifikation kann einerseits eine wichtige Quelle von Handlungskraft sein, andererseits jedoch auch zu blinden Flecken, Eskalationsdynamiken oder Überlastung führen."
+    },
+    {
+      "tag": "p",
+      "text": "Eine Arbeit (zunächst) nur mit Männern ermöglicht es, diese Dynamiken bewusster zu reflektieren und klarer zu gestalten."
+    },
+    {
+      "tag": "h1",
+      "text": "Unser Team Drei Perspektiven, ein gemeinsamer Prozess"
+    },
+    {
+      "tag": "p",
+      "text": "Das Retreat wird geleitet von:"
+    },
+    {
+      "tag": "li",
+      "text": "einem Unternehmer"
+    },
+    {
+      "tag": "p",
+      "text": "einem Unternehmer"
+    },
+    {
+      "tag": "li",
+      "text": "einem Psychoanalytiker"
+    },
+    {
+      "tag": "p",
+      "text": "einem Psychoanalytiker"
+    },
+    {
+      "tag": "li",
+      "text": "einem Rechtsanwalt und Mediator"
+    },
+    {
+      "tag": "p",
+      "text": "einem Rechtsanwalt und Mediator"
+    },
+    {
+      "tag": "p",
+      "text": "Alle drei sind erfahrene Executive Coaches und Prozessmoderatoren. Sie verbinden komplementäre Perspektiven und eine gemeinsame fachliche Ausrichtung. Und sie arbeiten auf Basis desselben Koordinatensystems und mit einem gemeinsamen Verständnis von Selbstführung und Entwicklung."
+    },
+    {
+      "tag": "p",
+      "text": "Jürgen Kugele"
+    },
+    {
+      "tag": "p",
+      "text": "Jürgen Kugele ist als Psychoanalytiker, Organisationsberater, Executive- und Lehr-Coach ein erfahrener Begleiter durch innere, und seit vielen Jahren auch durch äußere Wüsten dieser Welt."
+    },
+    {
+      "tag": "p",
+      "text": "Sein wissenschaftliches Interesse gilt der Erforschung meditativer Praktiken und mindfulness-basierter Konzepte in Transformationsprozessen von Individuen und Organisationen."
+    },
+    {
+      "tag": "p",
+      "text": "Das Da-Sein, die Präsenz, die Geistes-Gegenwart (Mindfulness) als Grundlage für bewusstes und wirksames Handeln betrachtet er als Achtsamkeitstrainer und Meditationslehrer auch für sich selbst seit vielen Jahren als beständige und tägliche Übung. Weitere Angaben unter www.kugele.org"
+    },
+    {
+      "tag": "p",
+      "text": "Carsten Dujesiefken"
+    },
+    {
+      "tag": "p",
+      "text": "Carsten Dujesiefken begleitet Menschen in verantwortungsvollen Positionen bei der Bewältigung komplexer Veränderungsprozesse. Er setzt den Naturraum gezielt als Umfeld für Reflexion und Neuorientierung ein. Sein Ansatz basiert auf der Verknüpfung langjähriger unternehmerischer Erfahrung mit einem fundierten Verständnis für prozessuale Abläufe."
+    },
+    {
+      "tag": "p",
+      "text": "Die Schwerpunkte seiner Arbeit liegen in der Unterstützung von Unternehmern und Führungskräften in Phasen des Übergangs. Dazu gehören die Bearbeitung existenzieller Fragestellungen, die Definition neuer Wertesysteme sowie die Begleitung bei der Abgabe operativer Verantwortung. Er agiert dabei als Berater und Coach, der die sachliche Ebene des Geschäfts mit der persönlichen Ebene der Entwicklung verbindet."
+    },
+    {
+      "tag": "p",
+      "text": "Weitere Angaben unter: www.pure-blue.de"
+    },
+    {
+      "tag": "p",
+      "text": "Prof. Dr. Ulrich Michel"
+    },
+    {
+      "tag": "p",
+      "text": "Ulrich Michel hat sich in Beratung und Lehre an der Schnittstelle zwischen Recht und Psychologie einen Namen gemacht. Er berät Einzelpersonen, Teams und Organisationen in Projekten und Prozessen, die zugleich seine Expertisen als Rechtsanwalt, Wirtschaftsmediator, Prozessmoderator und Business Coach erfordern. Beispielhaft sind die Lösung komplexer Konflikte, schwierige Verhandlungen, persönliche und organisationale Veränderungsprozesse sowie die Beratung und Moderation von Nachfolgeprozessen in Familienunternehmen."
+    },
+    {
+      "tag": "p",
+      "text": "weitere Angaben unter: www.ulrichmichel.de"
+    },
+    {
+      "tag": "p",
+      "text": "​ ​ ​ ​"
+    },
+    {
+      "tag": "h2",
+      "text": "Termine und Investition"
+    },
+    {
+      "tag": "h3",
+      "text": "Woche 1: Das Retreat:"
+    },
+    {
+      "tag": "h3",
+      "text": "Selbst.Bewusst.Sein"
+    },
+    {
+      "tag": "p",
+      "text": "29.10. – 05.11.2026"
+    },
+    {
+      "tag": "p",
+      "text": "Ort: Boscia African Farm, in der Trockensavanne zwischen Kalahari und Namib. Ein gechützter Rahmen für intensive moderierte Prozesse mit Impulsen und Reflektionen, ca 42 Stunden"
+    },
+    {
+      "tag": "p",
+      "text": "​​"
+    },
+    {
+      "tag": "li",
+      "text": "Prozessmoderation € 1725,- zzgl. MwSt."
+    },
+    {
+      "tag": "p",
+      "text": "Prozessmoderation € 1725,- zzgl. MwSt."
+    },
+    {
+      "tag": "li",
+      "text": "Unterkunft & Verpflegung (7 Nächte ): 1036,- zzgl. MwSt."
+    },
+    {
+      "tag": "p",
+      "text": "Unterkunft & Verpflegung (7 Nächte ): 1036,- zzgl. MwSt."
+    },
+    {
+      "tag": "h3",
+      "text": "Optionale Woche 2:"
+    },
+    {
+      "tag": "h3",
+      "text": "Vertiefung in der Wüste"
+    },
+    {
+      "tag": "p",
+      "text": "06.11. – 11.11.2026:"
+    },
+    {
+      "tag": "p",
+      "text": "Vertiefung des Prozesses mit noch stärkerer Reduktion unterwegs in der Natur Namibias."
+    },
+    {
+      "tag": "p",
+      "text": "Ca. 4 Stunden moderierte Arbeit täglich, darüber hinaus individuelle Reflexion."
+    },
+    {
+      "tag": "li",
+      "text": "Prozessmoderation: € 780,- zzgl. MwSt."
+    },
+    {
+      "tag": "p",
+      "text": "Prozessmoderation: € 780,- zzgl. MwSt."
+    },
+    {
+      "tag": "li",
+      "text": "Kostenumlage Übernachtung und Mahlzeiten: € ca 500,- ​"
+    },
+    {
+      "tag": "p",
+      "text": "Kostenumlage Übernachtung und Mahlzeiten: € ca 500,- ​"
+    },
+    {
+      "tag": "p",
+      "text": "Immer noch interessiert? Dann findest Du hier unsere Anmeldung und weitere Teilnehmerinformationen"
+    },
+    {
+      "tag": "p",
+      "text": "Teilnehmerinformationen"
+    },
+    {
+      "tag": "p",
+      "text": "Teilnehmervertrag"
+    },
+    {
+      "tag": "h2",
+      "text": "Kontakt"
+    },
+    {
+      "tag": "p",
+      "text": "Kontaktiere uns für weitere Informationen über unser Retreat in der namibischen Wüste. Wir freuen uns darauf, Deine Fragen zu beantworten und Dich auf Deinem Weg zu unterstützen."
+    },
+    {
+      "tag": "p",
+      "text": "info@retreat-namibia.com"
+    },
+    {
+      "tag": "p",
+      "text": "+49 (0) 4183/7735381"
+    },
+    {
+      "tag": "button",
+      "text": "Absenden"
+    },
+    {
+      "tag": "p",
+      "text": "Impressum"
+    },
+    {
+      "tag": "p",
+      "text": "Angaben gemäß § 5 TMG"
+    },
+    {
+      "tag": "p",
+      "text": "Anbieter:"
+    },
+    {
+      "tag": "p",
+      "text": "Jürgen Kugele An der Rehwiese 11 14129 Berlin"
+    },
+    {
+      "tag": "p",
+      "text": "Carsten Dujesiefken Roybergschneise 18 21266 Jesteburg"
+    },
+    {
+      "tag": "p",
+      "text": "Prof. Dr. Ulrich Michel Winterfeldtstraße 56 10781 Berlin"
+    },
+    {
+      "tag": "p",
+      "text": "– gemeinsam verantwortlich für den Inhalt dieser Website –"
+    },
+    {
+      "tag": "p",
+      "text": "⸻"
+    },
+    {
+      "tag": "p",
+      "text": "Kontakt:"
+    },
+    {
+      "tag": "p",
+      "text": "E-Mail: info@retreat-namibia.com (oder individuelle E-Mail-Adressen)"
+    },
+    {
+      "tag": "p",
+      "text": "Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV:"
+    },
+    {
+      "tag": "p",
+      "text": "Namibia"
+    },
+    {
+      "tag": "p",
+      "text": "info@website.de"
+    },
+    {
+      "tag": "p",
+      "text": "+49 (0) 456 7890"
+    },
+    {
+      "tag": "p",
+      "text": "© 2035 by Mindful Men. Powered and secured by Wix"
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "​"
+    },
+    {
+      "tag": "h2",
+      "text": "Ein moderierter Entwicklungsprozess für Menschen in unternehmerischer und gesellschaftlicher Verantwortung"
+    },
+    {
+      "tag": "h2",
+      "text": "Wer bin ich jenseits meiner Rollen?"
+    },
+    {
+      "tag": "h5",
+      "text": "Warum Namibia?"
+    },
+    {
+      "tag": "h2",
+      "text": "Ein moderierter Prozess auf 4 Ebenen"
+    },
+    {
+      "tag": "h2",
+      "text": "Der Teilnehmerkreis"
+    },
+    {
+      "tag": "h1",
+      "text": "Warum ein reines Männerretreat?"
+    },
+    {
+      "tag": "h1",
+      "text": "Unser Team Drei Perspektiven, ein gemeinsamer Prozess"
+    },
+    {
+      "tag": "h2",
+      "text": "Termine und Investition"
+    },
+    {
+      "tag": "h3",
+      "text": "Woche 1: Das Retreat:"
+    },
+    {
+      "tag": "h3",
+      "text": "Selbst.Bewusst.Sein"
+    },
+    {
+      "tag": "h3",
+      "text": "Optionale Woche 2:"
+    },
+    {
+      "tag": "h3",
+      "text": "Vertiefung in der Wüste"
+    },
+    {
+      "tag": "h2",
+      "text": "Kontakt"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://static.wixstatic.com/media/2733d3_b00163db311049b0b99a628fef09da8c~mv2.png/v1/fill/w_49,h_28,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/2733d3_b00163db311049b0b99a628fef09da8c~mv2.png",
+      "alt": "a0c0c018-38f2-4d54-995c-b4d2a241dacd.png",
+      "width": "980",
+      "height": "966",
+      "original": "https://static.wixstatic.com/media/2733d3_b00163db311049b0b99a628fef09da8c~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2733d3_4b992529747b4f67b726c93e7f0e7f30~mv2.png/v1/fill/w_123,h_67,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/2733d3_4b992529747b4f67b726c93e7f0e7f30~mv2.png",
+      "alt": "weitblick Busch.png",
+      "width": "491",
+      "height": "806",
+      "original": "https://static.wixstatic.com/media/2733d3_4b992529747b4f67b726c93e7f0e7f30~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2733d3_542ee253af1d4ddf8e9adbde7e179259~mv2.png/v1/fill/w_49,h_27,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/2733d3_542ee253af1d4ddf8e9adbde7e179259~mv2.png",
+      "alt": "nachthimmel.png",
+      "width": "980",
+      "height": "894",
+      "original": "https://static.wixstatic.com/media/2733d3_542ee253af1d4ddf8e9adbde7e179259~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2733d3_e7c9b323aa6d403d8372f3e329f787aa~mv2.png/v1/fill/w_123,h_123,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/2733d3_e7c9b323aa6d403d8372f3e329f787aa~mv2.png",
+      "alt": "Gemini_Generated_Image_kxzvgzkxzvgzkxzv.png",
+      "width": "491",
+      "height": "731",
+      "original": "https://static.wixstatic.com/media/2733d3_e7c9b323aa6d403d8372f3e329f787aa~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2733d3_0bd9630c601c439987b1938e186646b5~mv2.png/v1/fill/w_32,h_18,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/2733d3_0bd9630c601c439987b1938e186646b5~mv2.png",
+      "alt": "Post 2.png",
+      "width": "1629",
+      "height": "362",
+      "original": "https://static.wixstatic.com/media/2733d3_0bd9630c601c439987b1938e186646b5~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2733d3_3fd5a7f9fd9147a8a207f781b3162d2f~mv2.jpg/v1/fill/w_406,h_247,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/juergen_kugele_titel_edited.jpg",
+      "alt": "juergen_kugele_titel_edited.jpg",
+      "width": "406",
+      "height": "247",
+      "original": "https://static.wixstatic.com/media/2733d3_3fd5a7f9fd9147a8a207f781b3162d2f~mv2.jpg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2733d3_299fb9ed230a46dbbc6436fefc713d83~mv2.jpg/v1/fill/w_486,h_268,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/2733d3_299fb9ed230a46dbbc6436fefc713d83~mv2.jpg",
+      "alt": "",
+      "width": "486",
+      "height": "268",
+      "original": "https://static.wixstatic.com/media/2733d3_299fb9ed230a46dbbc6436fefc713d83~mv2.jpg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2733d3_21c67ae7da1343fbad424d8831eaf72f~mv2.jpg/v1/fill/w_434,h_239,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/CarstenDujesiefkenprint-41.jpg",
+      "alt": "CarstenDujesiefkenprint-41.jpg",
+      "width": "434",
+      "height": "239",
+      "original": "https://static.wixstatic.com/media/2733d3_21c67ae7da1343fbad424d8831eaf72f~mv2.jpg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2733d3_1d695e232c914e32800749e113c66008~mv2.jpg",
+      "alt": "",
+      "width": "490",
+      "height": "637",
+      "original": "https://static.wixstatic.com/media/2733d3_1d695e232c914e32800749e113c66008~mv2.jpg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/64a918_ecce71321e844673b977c572d915fa2b~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_ecce71321e844673b977c572d915fa2b~mv2.png",
+      "alt": "Facebook",
+      "width": "25",
+      "height": "25",
+      "original": "https://static.wixstatic.com/media/64a918_ecce71321e844673b977c572d915fa2b~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png",
+      "alt": "Instagram",
+      "width": "25",
+      "height": "25",
+      "original": "https://static.wixstatic.com/media/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png",
+      "alt": "X",
+      "width": "25",
+      "height": "25",
+      "original": "https://static.wixstatic.com/media/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png",
+      "alt": "TikTok",
+      "width": "25",
+      "height": "25",
+      "original": "https://static.wixstatic.com/media/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "/",
+      "text": ""
+    },
+    {
+      "href": "/",
+      "text": "Mindful Men"
+    },
+    {
+      "href": "/",
+      "text": "Start"
+    },
+    {
+      "href": "/",
+      "text": "Willkommen"
+    },
+    {
+      "href": "/",
+      "text": "Veranstaltungen"
+    },
+    {
+      "href": "/",
+      "text": "Über uns"
+    },
+    {
+      "href": "/",
+      "text": "Kontakt"
+    },
+    {
+      "href": "/event-list",
+      "text": "Veranstaltungen"
+    },
+    {
+      "href": "/_files/ugd/2733d3_edfe249461bd48f9b5bab958682dcf99.pdf",
+      "text": "Teilnehmerinformation.pdf"
+    },
+    {
+      "href": "/_files/ugd/2733d3_6529008aa938412d821c31f8ef274e69.docx",
+      "text": "Teilnehmervertrag"
+    }
+  ],
+  "external_links": [
+    {
+      "href": "mailto:welcome@retreat-namibia.com?subject=Euer%20Angebot",
+      "text": "Gespräch vereinbaren"
+    },
+    {
+      "href": "mailto:welcome@retreat-namibia.com?subject=Euer%20Angebot",
+      "text": "Kontakt aufnehmen"
+    },
+    {
+      "href": "http://www.kugele.org",
+      "text": "www.kugele.org"
+    },
+    {
+      "href": "http://www.pure-blue.de",
+      "text": "www.pure-blue.de"
+    },
+    {
+      "href": "http://www.ulrichmichel.de",
+      "text": "www.ulrichmichel.de"
+    },
+    {
+      "href": "mailto:info@retreat-namibia.com",
+      "text": "info@retreat-namibia.com"
+    },
+    {
+      "href": "mailto:info@retreat-namibia.com",
+      "text": "info@retreat-namibia.com"
+    },
+    {
+      "href": "mailto:info@website.de",
+      "text": "info@website.de"
+    },
+    {
+      "href": "https://www.facebook.com/wix",
+      "text": ""
+    },
+    {
+      "href": "https://www.instagram.com/wix",
+      "text": ""
+    },
+    {
+      "href": "https://x.com/wix",
+      "text": ""
+    },
+    {
+      "href": "https://www.tiktok.com/@wix",
+      "text": ""
+    },
+    {
+      "href": "https://www.wix.com",
+      "text": ""
+    }
+  ],
+  "path": "/",
+  "status": 200,
+  "final_url": "https://www.retreat-namibia.com/",
+  "in_sitemap": true,
+  "lastmod": "2026-05-13"
+}

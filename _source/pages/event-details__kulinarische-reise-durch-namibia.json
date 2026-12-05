@@ -1,0 +1,291 @@
+{
+  "url": "https://www.retreat-namibia.com/event-details/kulinarische-reise-durch-namibia",
+  "title": "Kulinarische Reise durch Namibia | Mindful Men",
+  "meta_description": "Genießen Sie ein kulinarisches Erlebnis mit wilden Aromen der Region, gepaart mit inspirierenden Gesprächen am Lagerfeuer.",
+  "meta_robots": "index",
+  "canonical": "https://www.retreat-namibia.com/event-details/kulinarische-reise-durch-namibia",
+  "lang": "de",
+  "og": {
+    "og:title": "Kulinarische Reise durch Namibia | Mindful Men",
+    "og:description": "Genießen Sie ein kulinarisches Erlebnis mit wilden Aromen der Region, gepaart mit inspirierenden Gesprächen am Lagerfeuer.",
+    "og:image": "https://static.wixstatic.com/media/2733d3_c6586882117447848139443edb260999~mv2.png/v1/fill/w_1344,h_768,al_c/2733d3_c6586882117447848139443edb260999~mv2.png",
+    "og:image:width": "1344",
+    "og:image:height": "768",
+    "og:url": "https://www.retreat-namibia.com/event-details/kulinarische-reise-durch-namibia",
+    "og:site_name": "Mindful Men",
+    "og:type": "website"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Kulinarische Reise durch Namibia | Mindful Men",
+    "twitter:description": "Genießen Sie ein kulinarisches Erlebnis mit wilden Aromen der Region, gepaart mit inspirierenden Gesprächen am Lagerfeuer.",
+    "twitter:image": "https://static.wixstatic.com/media/2733d3_c6586882117447848139443edb260999~mv2.png/v1/fill/w_1344,h_768,al_c/2733d3_c6586882117447848139443edb260999~mv2.png"
+  },
+  "hreflang": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "Kulinarische Reise durch Namibia",
+      "description": "Genießen Sie ein kulinarisches Erlebnis mit wilden Aromen der Region, gepaart mit inspirierenden Gesprächen am Lagerfeuer.",
+      "startDate": "2026-04-02T17:40:32+02:00",
+      "endDate": "2026-04-02T19:40:32+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@type": "Place",
+        "url": "https://www.retreat-namibia.com/event-details/kulinarische-reise-durch-namibia",
+        "name": "Dune Camp",
+        "address": "Namib"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://static.wixstatic.com/media/2733d3_c6586882117447848139443edb260999~mv2.png/v1/fill/w_1344,h_768,al_c/2733d3_c6586882117447848139443edb260999~mv2.png",
+        "width": "1344",
+        "height": "768"
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "text": "Mindful Men"
+    },
+    {
+      "tag": "li",
+      "text": "Start"
+    },
+    {
+      "tag": "p",
+      "text": "Start"
+    },
+    {
+      "tag": "li",
+      "text": "Willkommen"
+    },
+    {
+      "tag": "p",
+      "text": "Willkommen"
+    },
+    {
+      "tag": "li",
+      "text": "Veranstaltungen"
+    },
+    {
+      "tag": "p",
+      "text": "Veranstaltungen"
+    },
+    {
+      "tag": "li",
+      "text": "Über uns"
+    },
+    {
+      "tag": "p",
+      "text": "Über uns"
+    },
+    {
+      "tag": "li",
+      "text": "Kontakt"
+    },
+    {
+      "tag": "p",
+      "text": "Kontakt"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "p",
+      "text": "More"
+    },
+    {
+      "tag": "h1",
+      "text": "Kulinarische Reise durch Namibia"
+    },
+    {
+      "tag": "p",
+      "text": "Do., 02. Apr."
+    },
+    {
+      "tag": "p",
+      "text": "Dune Camp"
+    },
+    {
+      "tag": "p",
+      "text": "Genießen Sie ein kulinarisches Erlebnis mit wilden Aromen der Region, gepaart mit inspirierenden Gesprächen am Lagerfeuer."
+    },
+    {
+      "tag": "h2",
+      "text": "Zeit & Ort"
+    },
+    {
+      "tag": "p",
+      "text": "02. Apr. 2026, 17:40 – 19:40"
+    },
+    {
+      "tag": "p",
+      "text": "Dune Camp, Namib"
+    },
+    {
+      "tag": "h2",
+      "text": "Über die Veranstaltung"
+    },
+    {
+      "tag": "button",
+      "text": "Mehr anzeigen"
+    },
+    {
+      "tag": "h2",
+      "text": "Diese Veranstaltung teilen"
+    },
+    {
+      "tag": "p",
+      "text": "Namibia"
+    },
+    {
+      "tag": "p",
+      "text": "info@website.de"
+    },
+    {
+      "tag": "p",
+      "text": "+49 (0) 456 7890"
+    },
+    {
+      "tag": "p",
+      "text": "© 2035 by Mindful Men. Powered and secured by Wix"
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Kulinarische Reise durch Namibia"
+    },
+    {
+      "tag": "h2",
+      "text": "Zeit & Ort"
+    },
+    {
+      "tag": "h2",
+      "text": "Über die Veranstaltung"
+    },
+    {
+      "tag": "h2",
+      "text": "Diese Veranstaltung teilen"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://static.wixstatic.com/media/2733d3_c6586882117447848139443edb260999~mv2.png/v1/fill/w_49,h_28,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_auto/2733d3_c6586882117447848139443edb260999~mv2.png",
+      "alt": "Kulinarische Reise durch Namibia",
+      "width": null,
+      "height": null,
+      "original": "https://static.wixstatic.com/media/2733d3_c6586882117447848139443edb260999~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/64a918_ecce71321e844673b977c572d915fa2b~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_ecce71321e844673b977c572d915fa2b~mv2.png",
+      "alt": "Facebook",
+      "width": "25",
+      "height": "25",
+      "original": "https://static.wixstatic.com/media/64a918_ecce71321e844673b977c572d915fa2b~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png",
+      "alt": "Instagram",
+      "width": "25",
+      "height": "25",
+      "original": "https://static.wixstatic.com/media/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png",
+      "alt": "X",
+      "width": "25",
+      "height": "25",
+      "original": "https://static.wixstatic.com/media/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png",
+      "alt": "TikTok",
+      "width": "25",
+      "height": "25",
+      "original": "https://static.wixstatic.com/media/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "/",
+      "text": ""
+    },
+    {
+      "href": "/",
+      "text": "Mindful Men"
+    },
+    {
+      "href": "/",
+      "text": "Start"
+    },
+    {
+      "href": "/",
+      "text": "Willkommen"
+    },
+    {
+      "href": "/",
+      "text": "Veranstaltungen"
+    },
+    {
+      "href": "/",
+      "text": "Über uns"
+    },
+    {
+      "href": "/",
+      "text": "Kontakt"
+    },
+    {
+      "href": "/event-list",
+      "text": "Veranstaltungen"
+    },
+    {
+      "href": "/event-list",
+      "text": "Jetzt andere Veranstaltungen ansehen"
+    }
+  ],
+  "external_links": [
+    {
+      "href": "https://twitter.com/intent/tweet?url=https://www.retreat-namibia.com/event-details/kulinarische-reise-durch-namibia&text=Diese%20Veranstaltung%20jetzt%20ansehen%20und%20teilnehmen.",
+      "text": ""
+    },
+    {
+      "href": "https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.retreat-namibia.com%2Fevent-details%2Fkulinarische-reise-durch-namibia",
+      "text": ""
+    },
+    {
+      "href": "mailto:info@website.de",
+      "text": "info@website.de"
+    },
+    {
+      "href": "https://www.facebook.com/wix",
+      "text": ""
+    },
+    {
+      "href": "https://www.instagram.com/wix",
+      "text": ""
+    },
+    {
+      "href": "https://x.com/wix",
+      "text": ""
+    },
+    {
+      "href": "https://www.tiktok.com/@wix",
+      "text": ""
+    },
+    {
+      "href": "https://www.wix.com",
+      "text": ""
+    }
+  ],
+  "path": "/event-details/kulinarische-reise-durch-namibia",
+  "status": 200,
+  "final_url": "https://www.retreat-namibia.com/event-details/kulinarische-reise-durch-namibia",
+  "in_sitemap": true,
+  "lastmod": "2026-03-02"
+}
