@@ -1,0 +1,31 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "retreat-namibia",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
+  },
+  "routes": [
+    { "pattern": "www.retreat-namibia.com", "custom_domain": true },
+    { "pattern": "retreat-namibia.com", "custom_domain": true }
+  ],
+  "vars": {
+    "SITE_NAME": "Executive Retreat Namibia",
+    "CANONICAL_HOST": "www.retreat-namibia.com",
+    "MAIL_TO": "info@retreat-namibia.com",
+    "MAIL_FROM": "website@retreat-namibia.com",
+    "CONTACT_PATH": "/kontakt",
+    "THANKS_PATH": "/kontakt?gesendet=1",
+    "MSG_OK": "Vielen Dank für Ihre Anfrage! Wir melden uns in Kürze persönlich bei Ihnen.",
+    "MSG_INVALID": "Bitte prüfen Sie Ihre Angaben (Name, gültige E-Mail, Nachricht und Einwilligung).",
+    "MSG_FAIL": "Das hat leider nicht geklappt. Bitte schreiben Sie uns direkt an info@retreat-namibia.com."
+  },
+  // Variante A: Cloudflare Email Routing (siehe README)
+  "send_email": [{ "name": "MAIL", "destination_address": "info@retreat-namibia.com" }],
+  "observability": { "enabled": true }
+}

@@ -1,0 +1,120 @@
+{
+  "weitblick-savanne-namibia": {
+    "name": "weitblick-savanne-namibia",
+    "alt": "Mann sitzt auf einem Felsen und blickt über die weite Savanne Namibias zu fernen Bergen",
+    "w": 2400,
+    "h": 1309,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "sternenhimmel-namibia": {
+    "name": "sternenhimmel-namibia",
+    "alt": "Einzelne Person unter dem Sternenhimmel der Milchstraße in der namibischen Savanne",
+    "w": 2400,
+    "h": 1309,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "maenner-am-lagerfeuer-savanne": {
+    "name": "maenner-am-lagerfeuer-savanne",
+    "alt": "Gruppe von Männern im Gespräch am Lagerfeuer unter Akazien in der Abenddämmerung",
+    "w": 2048,
+    "h": 2048,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2048
+    ]
+  },
+  "fussspuren-im-sand": {
+    "name": "fussspuren-im-sand",
+    "alt": "Fußspuren im roten Sand der Trockensavanne mit Akazien am Horizont",
+    "w": 2400,
+    "h": 1341,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "spur-durch-die-duenen": {
+    "name": "spur-durch-die-duenen",
+    "alt": "Spur eines Wanderers über einen Dünenkamm in der Wüste im warmen Abendlicht",
+    "w": 1344,
+    "h": 768,
+    "widths": [
+      480,
+      800,
+      1200,
+      1344
+    ]
+  },
+  "milchstrasse-ueber-duenen": {
+    "name": "milchstrasse-ueber-duenen",
+    "alt": "Milchstraße über den Dünen der Wüste in der Dämmerung",
+    "w": 1344,
+    "h": 768,
+    "widths": [
+      480,
+      800,
+      1200,
+      1344
+    ]
+  },
+  "tonschale-im-sand": {
+    "name": "tonschale-im-sand",
+    "alt": "Leere Tonschale im Wüstensand im Gegenlicht – Symbol für Reduktion und Offenheit",
+    "w": 2048,
+    "h": 1152,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2048
+    ]
+  },
+  "juergen-kugele": {
+    "name": "juergen-kugele",
+    "alt": "Porträt Jürgen Kugele, Psychoanalytiker und Executive Coach",
+    "w": 1032,
+    "h": 750,
+    "widths": [
+      480,
+      800,
+      1032
+    ]
+  },
+  "carsten-dujesiefken": {
+    "name": "carsten-dujesiefken",
+    "alt": "Porträt Carsten Dujesiefken, Unternehmer, Berater und Coach",
+    "w": 2000,
+    "h": 1334,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2000
+    ]
+  },
+  "ulrich-michel": {
+    "name": "ulrich-michel",
+    "alt": "Porträt Prof. Dr. Ulrich Michel, Rechtsanwalt, Mediator und Coach",
+    "w": 1024,
+    "h": 683,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+path: /termine-und-preise
+order: 11
+group: Info
+nav: Termine & Preise
+title: "Termine & Preise 2026 | Executive Retreat Namibia"
+description: "Executive Retreat Namibia 2026: Woche 1 vom 29.10. bis 05.11. auf der Boscia African Farm, optionale Woche 2 bis 11.11. Preise, Bedingungen, Unterlagen."
+summary: "Termine, Leistungen und Preise 2026 für Woche 1 und die optionale Woche 2, Teilnahmebedingungen und Download der Anmeldeunterlagen."
+image: milchstrasse-ueber-duenen
+jsonld:
+  - "@type": EducationEvent
+    "@id": "{{site}}/#retreat-2026"
+    name: "Executive Retreat Namibia 2026 – Selbst.Bewusst.Sein"
+    description: "Moderierter Entwicklungsprozess zu Mindfulness und Selbstführung für Unternehmer, Führungskräfte und Verantwortungsträger; ca. 42 Stunden strukturierte Arbeit auf der Boscia African Farm in Namibia."
+    startDate: "2026-10-29"
+    endDate: "2026-11-05"
+    eventStatus: "https://schema.org/EventScheduled"
+    eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode"
+    inLanguage: de
+    location: { "@type": Place, name: "Boscia African Farm", address: { "@type": PostalAddress, addressCountry: NA } }
+    organizer: { "@id": "{{site}}/#organization" }
+    offers:
+      - { "@type": Offer, name: "Prozessmoderation Woche 1", price: "1725", priceCurrency: EUR, url: "{{url}}", availability: "https://schema.org/InStock", priceSpecification: { "@type": UnitPriceSpecification, price: "1725", priceCurrency: EUR, valueAddedTaxIncluded: false } }
+      - { "@type": Offer, name: "Unterkunft & Verpflegung (7 Nächte)", price: "1036", priceCurrency: EUR, url: "{{url}}", availability: "https://schema.org/InStock", priceSpecification: { "@type": UnitPriceSpecification, price: "1036", priceCurrency: EUR, valueAddedTaxIncluded: false } }
+  - "@type": EducationEvent
+    "@id": "{{site}}/#vertiefung-2026"
+    name: "Executive Retreat Namibia 2026 – Optionale Woche 2: Vertiefung in der Wüste"
+    description: "Optionale Vertiefungswoche mit ca. vier Stunden moderierter Arbeit täglich, unterwegs in der Natur Namibias."
+    startDate: "2026-11-06"
+    endDate: "2026-11-11"
+    eventStatus: "https://schema.org/EventScheduled"
+    eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode"
+    inLanguage: de
+    location: { "@type": Place, name: "Namibia", address: { "@type": PostalAddress, addressCountry: NA } }
+    organizer: { "@id": "{{site}}/#organization" }
+    superEvent: { "@id": "{{site}}/#retreat-2026" }
+    offers: { "@type": Offer, price: "780", priceCurrency: EUR, url: "{{url}}", priceSpecification: { "@type": UnitPriceSpecification, price: "780", priceCurrency: EUR, valueAddedTaxIncluded: false } }
+blocks:
+  - type: hero
+    image: milchstrasse-ueber-duenen
+    size: medium
+    eyebrow: Termine & Investition
+    title: "Executive Retreat Namibia 2026"
+    lead: "Eine Woche moderierter Entwicklungsprozess auf der Boscia African Farm – und auf Wunsch eine zweite Woche zur Vertiefung, unterwegs in der Wüste."
+
+  - type: facts
+    eyebrow: Woche 1 · Das Retreat
+    title: "Selbst.Bewusst.Sein"
+    items:
+      - label: Termin
+        value: "29.10. – 05.11.2026"
+      - label: Ort
+        value: "Boscia African Farm, Trockensavanne zwischen Kalahari und Namib"
+      - label: Umfang
+        value: "ca. 42 Stunden moderierte Prozessarbeit mit Impulsen und Reflexion"
+      - label: Prozessmoderation
+        value: "1.725 € zzgl. MwSt."
+      - label: Unterkunft & Verpflegung
+        value: "1.036 € zzgl. MwSt. (7 Nächte)"
+    note: "Ein geschützter Rahmen für intensive moderierte Prozesse. Der Workshop findet ab sechs Teilnehmern statt."
+
+  - type: facts
+    tone: tint
+    eyebrow: Optionale Woche 2
+    title: "Vertiefung in der Wüste"
+    items:
+      - label: Termin
+        value: "06.11. – 11.11.2026"
+      - label: Ort
+        value: "Unterwegs in der Natur Namibias"
+      - label: Umfang
+        value: "ca. 4 Stunden moderierte Arbeit täglich, darüber hinaus individuelle Reflexion"
+      - label: Prozessmoderation
+        value: "780 € zzgl. MwSt."
+      - label: Übernachtung & Mahlzeiten
+        value: "Kostenumlage ca. 500 €"
+    note: "Vertiefung des Prozesses mit noch stärkerer Reduktion. Die zweite Woche findet ab drei Teilnehmern statt."
+
+  - type: text
+    eyebrow: Gut zu wissen
+    title: "Rahmenbedingungen"
+    image: tonschale-im-sand
+    body: |
+      - **Leistung:** Gegenstand der Teilnahme sind Moderations-, Coaching- und Prozessbegleitungsleistungen. Unterkunft, Verpflegung, An- und Abreise sowie Transfers buchen Sie direkt bei den jeweiligen Leistungserbringern – wir unterstützen Sie dabei gern.
+      - **Zahlung:** 50 % der Teilnahmegebühr bei Vertragsschluss, der Rest zwei Monate vor Beginn.
+      - **Rücktritt:** bis 60 Tage vor Beginn mit Erstattung von 50 % der Teilnahmegebühr; danach durch Stellung eines Ersatzteilnehmers.
+      - **Fortbildung:** Auf Wunsch erhalten Sie eine Teilnahmebescheinigung (42 Stunden Woche 1, 24 Stunden Woche 2).
+      - **Kein Therapieangebot:** Das Retreat dient der beruflichen Reflexion und Entwicklung; es ist keine medizinische oder psychotherapeutische Behandlung.
+
+      Maßgeblich sind die Bedingungen im Teilnehmervertrag.
+
+  - type: cards
+    tone: dark
+    eyebrow: Anmeldung & Unterlagen
+    title: "Immer noch interessiert?"
+    intro: "Hier finden Sie die Teilnehmerinformationen und den Teilnehmervertrag. Gern schicken wir Ihnen die Unterlagen auch zu und besprechen offene Fragen vorab persönlich."
+    columns: 3
+    items:
+      - title: Teilnehmerinformationen
+        body: "Workshopbeschreibung mit Anliegen, Konzept, Methodik, Setting und Team (PDF)."
+        href: /files/executive-retreat-namibia-workshopbeschreibung.pdf
+        linkLabel: "PDF herunterladen"
+      - title: Teilnehmervertrag
+        body: "Vertrag zur verbindlichen Anmeldung inklusive Buchungsoption für Woche 2 (Word-Dokument)."
+        href: /files/executive-retreat-namibia-teilnehmervertrag.docx
+        linkLabel: "Vertrag herunterladen"
+      - title: Persönliche Anfrage
+        body: "Sie haben Fragen oder möchten zuerst ein Vorgespräch führen? Schreiben Sie uns."
+        href: /kontakt
+        linkLabel: "Zur Anfrage"

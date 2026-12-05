@@ -1,0 +1,140 @@
+path: /
+order: 1
+group: Kern
+nav: Start
+title: "Executive Retreat Namibia 2026 – Selbstführung & Klarheit"
+description: "Moderierter Entwicklungsprozess für Unternehmer und Führungskräfte in der namibischen Savanne: Mindfulness, Selbstführung, Orientierung. 29.10.–05.11.2026."
+summary: "Überblick über das Executive Retreat Namibia: Anliegen, Ort, Konzept mit vier Ebenen, Teilnehmerkreis, Team, Termine 2026 und Kontakt."
+image: weitblick-savanne-namibia
+priority: 1
+jsonld:
+  - "@type": EducationEvent
+    "@id": "{{site}}/#retreat-2026"
+    name: "Executive Retreat Namibia 2026 – Selbst.Bewusst.Sein"
+    description: "Moderierter Entwicklungsprozess zu Mindfulness und Selbstführung für Unternehmer, Führungskräfte und Verantwortungsträger; ca. 42 Stunden strukturierte Arbeit auf der Boscia African Farm in Namibia."
+    startDate: "2026-10-29"
+    endDate: "2026-11-05"
+    eventStatus: "https://schema.org/EventScheduled"
+    eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode"
+    inLanguage: de
+    location: { "@type": Place, name: "Boscia African Farm", address: { "@type": PostalAddress, addressCountry: NA } }
+    organizer: { "@id": "{{site}}/#organization" }
+    performer: [{ "@id": "{{site}}/#juergen-kugele" }, { "@id": "{{site}}/#carsten-dujesiefken" }, { "@id": "{{site}}/#ulrich-michel" }]
+    audience: { "@type": BusinessAudience, audienceType: "Unternehmer, Führungskräfte, Berater und Verantwortungsträger aus Wirtschaft, Politik und Gesellschaft" }
+    offers:
+      "@type": Offer
+      url: "{{site}}/termine-und-preise"
+      price: "1725"
+      priceCurrency: EUR
+      availability: "https://schema.org/InStock"
+      validFrom: "2026-01-01"
+      priceSpecification: { "@type": UnitPriceSpecification, price: "1725", priceCurrency: EUR, valueAddedTaxIncluded: false }
+blocks:
+  - type: hero
+    image: weitblick-savanne-namibia
+    eyebrow: Executive Retreat Namibia · 29.10.–05.11.2026
+    title: "Selbstführung. Klarheit. Orientierung."
+    lead: "Ein moderierter Entwicklungsprozess für Menschen in unternehmerischer und gesellschaftlicher Verantwortung – in der Weite der namibischen Trockensavanne zwischen Kalahari und Namib."
+    button: { label: "Unverbindlich anfragen", href: /kontakt }
+    button2: { label: "Termine & Investition", href: /termine-und-preise }
+
+  - type: text
+    eyebrow: Unser Anliegen
+    title: "Wer bin ich jenseits meiner Rollen?"
+    image: fussspuren-im-sand
+    body: |
+      Im Laufe eines Lebens entstehen viele Strukturen: Rollen, Verpflichtungen, Routinen. Vieles davon ist sinnvoll. Manches wird einfach fortgeführt.
+
+      Irgendwann stellt sich die Frage, was davon wirklich wesentlich ist – auch jenseits von Funktion, Erfolg, Besitz und Erwartungen. Wie fühlt sich das eigene Leben innerlich stimmig an?
+
+      **Nicht als Rückzug, sondern als Grundlage für klare Entscheidungen.** Nicht zwingend, um etwas völlig Neues zu beginnen – sondern oft, um das Bestehende bewusster zu führen.
+
+  - type: text
+    tone: dark
+    eyebrow: Warum Namibia?
+    title: "Weil bestimmte Fragen Abstand brauchen."
+    image: sternenhimmel-namibia
+    imageSide: left
+    body: |
+      Im Alltag bewegen wir uns in dichten Strukturen: Organisationen, Rollen, Erwartungen, permanente Kommunikation.
+
+      Die Wüstenlandschaft Namibias schafft einen Gegenpol: **Reduktion statt Reizüberflutung, Weite statt Verdichtung.** Diese Umgebung unterstützt eine Form von Aufmerksamkeit, in der Wahrnehmung klarer wird, Perspektiven sich erweitern und Entscheidungen bewusster getroffen werden können.
+
+      Die Wüste wirkt dabei nicht als Kulisse, sondern als strukturgebendes Element des Prozesses.
+
+  - type: cards
+    eyebrow: Ein moderierter Prozess auf vier Ebenen
+    title: "Kein Seminar – ein Entwicklungsprozess"
+    intro: "Im Zentrum steht die Fähigkeit, die eigene Wahrnehmung zu schärfen, innere Prozesse zu verstehen und daraus klare Entscheidungen abzuleiten. Unser Ansatz nutzt ein Koordinatensystem mit vier Ebenen – verbunden durch **Mindfulness** als gemeinsame Grundlage."
+    columns: 4
+    items:
+      - kicker: "01"
+        title: Innere Welt
+        body: "Wahrnehmung, Emotion, Selbstführung."
+      - kicker: "02"
+        title: Beziehung
+        body: "Interaktion, Konflikt, Perspektive."
+      - kicker: "03"
+        title: System
+        body: "Rolle, Verantwortung, Dynamik."
+      - kicker: "04"
+        title: Kontext
+        body: "Wirtschaftliche und organisatorische Rahmenbedingungen."
+
+  - type: text
+    tone: tint
+    eyebrow: Teilnehmerkreis
+    title: "Für Verantwortungsträger – in kleiner, vertraulicher Runde"
+    image: maenner-am-lagerfeuer-savanne
+    body: |
+      Das Retreat richtet sich an **Unternehmer, Führungskräfte, Berater** und ganz grundlegend an Verantwortungsträger aus Wirtschaft, Politik und Gesellschaft. Die Gruppe ist bewusst klein und vertraulich gehalten.
+
+      **Warum zunächst ein reines Männerretreat?** Die Themen dieses Prozesses betreffen Menschen aller Geschlechter. Männer sind jedoch oft stärker über ihre Wirksamkeit im Außen und ihre Funktionen identifiziert – eine Quelle von Handlungskraft, aber auch von blinden Flecken, Eskalationsdynamiken oder Überlastung. Ein Peer-Rahmen nur mit Männern ermöglicht es, diese Dynamiken bewusster zu reflektieren.
+    button: { label: "Konzept & Methodik im Detail", href: /programm }
+
+  - type: team
+    eyebrow: Unser Team
+    title: "Drei Perspektiven, ein gemeinsamer Prozess"
+    intro: "Ein Unternehmer, ein Psychoanalytiker, ein Rechtsanwalt und Mediator: Alle drei sind erfahrene Executive Coaches und Prozessmoderatoren – und arbeiten auf Basis desselben Koordinatensystems."
+    members:
+      - name: Jürgen Kugele
+        role: Psychoanalytiker, Organisationsberater, Executive- & Lehr-Coach
+        image: juergen-kugele
+        body: "Erfahrener Begleiter durch innere – und seit vielen Jahren auch äußere – Wüsten dieser Welt; Achtsamkeitstrainer und Meditationslehrer."
+      - name: Carsten Dujesiefken
+        role: Unternehmer, Berater & Coach
+        image: carsten-dujesiefken
+        body: "Begleitet Unternehmer und Führungskräfte in Phasen des Übergangs und setzt den Naturraum gezielt für Reflexion und Neuorientierung ein."
+      - name: Prof. Dr. Ulrich Michel
+        role: Rechtsanwalt, Wirtschaftsmediator, Business Coach
+        image: ulrich-michel
+        body: "Berät an der Schnittstelle von Recht und Psychologie – bei komplexen Konflikten, Verhandlungen und Nachfolgeprozessen."
+
+  - type: facts
+    tone: tint
+    eyebrow: Termine & Investition 2026
+    title: "Woche 1: Selbst.Bewusst.Sein"
+    items:
+      - label: Termin
+        value: "29.10. – 05.11.2026"
+      - label: Ort
+        value: "Boscia African Farm, Namibia"
+      - label: Umfang
+        value: "ca. 42 Stunden moderierte Prozessarbeit"
+      - label: Prozessmoderation
+        value: "1.725 € zzgl. MwSt."
+      - label: Unterkunft & Verpflegung
+        value: "1.036 € zzgl. MwSt. (7 Nächte)"
+      - label: Optional
+        value: "Woche 2 „Vertiefung in der Wüste“, 06.–11.11.2026"
+    button: { label: "Alle Details & Unterlagen", href: /termine-und-preise }
+
+  - type: contact
+    id: anfrage
+    eyebrow: Kontakt
+    title: "Interesse? Sprechen wir miteinander."
+    intro: "Für Fragen, Unterlagen oder ein persönliches Vorgespräch schreiben Sie uns – wir melden uns zeitnah und vertraulich."
+    aside: |
+      **Executive Retreat Namibia**
+      E-Mail: [info@retreat-namibia.com](mailto:info@retreat-namibia.com)
+      Telefon: [+49 (0) 4183 7735381](tel:+4941837735381)

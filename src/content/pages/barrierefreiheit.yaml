@@ -1,0 +1,33 @@
+path: /barrierefreiheit
+order: 92
+group: Rechtliches
+nav: Barrierefreiheit
+title: "Erklärung zur Barrierefreiheit | Executive Retreat Namibia"
+description: "Erklärung zur Barrierefreiheit der Website retreat-namibia.com: Umsetzung nach WCAG 2.2, Tastaturbedienung, Kontraste, Alternativtexte und Kontakt für Hinweise."
+priority: 0.2
+h1: Erklärung zur Barrierefreiheit
+updated: "2026-12-05"
+blocks:
+  - type: prose
+    body: |
+      Stand: Dezember 2026
+
+      Wir möchten, dass alle Menschen diese Website gut nutzen können. Sie wurde mit Orientierung an den **Web Content Accessibility Guidelines (WCAG) 2.2, Stufe AA**, umgesetzt.
+
+      ## Was wir umgesetzt haben
+
+      - Festgelegte Seitensprache (Deutsch) und semantisch korrekte Überschriftenstruktur auf jeder Seite
+      - Alternativtexte für alle inhaltlichen Bilder
+      - Vollständige Bedienbarkeit per Tastatur mit sichtbarem Fokus
+      - Farbkontraste, die den Anforderungen der Stufe AA entsprechen
+      - Formular mit beschrifteten Feldern und verständlichen Fehlermeldungen
+      - Verzicht auf automatisch abspielende Medien; reduzierte Animationen bei entsprechender Systemeinstellung
+      - Responsive Darstellung und Zoom bis 200 % ohne Inhaltsverlust
+
+      ## Bekannte Einschränkungen
+
+      Die herunterladbaren Teilnehmerunterlagen (PDF und Word-Dokument) sind möglicherweise nicht vollständig barrierefrei. Gern senden wir Ihnen die Inhalte auf Anfrage in einer anderen Form zu.
+
+      ## Hinweise und Kontakt
+
+      Ist Ihnen eine Barriere aufgefallen oder benötigen Sie Unterstützung? Schreiben Sie uns an [info@retreat-namibia.com](mailto:info@retreat-namibia.com) oder rufen Sie an unter +49 (0) 4183 7735381. Wir kümmern uns zeitnah darum.

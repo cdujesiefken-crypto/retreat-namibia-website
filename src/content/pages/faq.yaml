@@ -1,0 +1,47 @@
+path: /faq
+order: 12
+group: Info
+nav: FAQ
+title: "Häufige Fragen zum Executive Retreat Namibia"
+description: "Antworten zum Executive Retreat Namibia: Für wen ist es, was passiert dort, wie anreisen, was kostet es, warum ein Männerretreat, wie läuft die Anmeldung ab?"
+summary: "Fragen und Antworten zu Zielgruppe, Ablauf, Ort, Anreise, Kosten, Anmeldung, Stornierung und Männer-Format."
+image: sternenhimmel-namibia
+h1: "Häufige Fragen zum Retreat"
+blocks:
+  - type: faq
+    title: "Das Retreat"
+    items:
+      - q: "Was ist das Executive Retreat Namibia?"
+        a: "Ein moderierter Entwicklungsprozess – kein klassisches Seminar – für Menschen in unternehmerischer und gesellschaftlicher Verantwortung. Im Mittelpunkt stehen Mindfulness und Selbstführung als Grundlage professioneller Wirksamkeit: die eigene Wahrnehmung schärfen, innere Prozesse verstehen und daraus klare Entscheidungen ableiten."
+      - q: "Für wen ist das Retreat gedacht?"
+        a: "Für Unternehmer, Führungskräfte, Berater und Verantwortungsträger aus Wirtschaft, Politik und Gesellschaft. Die Gruppe ist bewusst klein und vertraulich. Das Retreat 2026 ist zunächst als Männerretreat konzipiert."
+      - q: "Warum ein reines Männerretreat?"
+        a: "Die Themen betreffen alle Geschlechter. Viele Männer sind jedoch stark über ihre Funktion und Wirksamkeit im Außen identifiziert. Ein geschlechterhomogener Peer-Rahmen erleichtert es, diese Dynamiken offen zu reflektieren – nicht als Abgrenzung, sondern als bewusst gestalteter Prozess."
+      - q: "Wie arbeiten Sie im Retreat?"
+        a: "Mit moderierten Gruppenprozessen, Dyaden und Triaden, strukturierter Reflexion, Einzelcoachings und Peer-Austausch – entlang eines Koordinatensystems mit vier Ebenen: Innere Welt, Beziehung, System und Kontext."
+      - q: "Ist das Retreat eine Therapie?"
+        a: "Nein. Das Retreat dient der beruflichen Reflexion und Entwicklung von Führungskompetenz und ist keine medizinische oder psychotherapeutische Behandlung."
+  - type: faq
+    tone: tint
+    title: "Ort, Termine & Kosten"
+    items:
+      - q: "Wann und wo findet das Retreat statt?"
+        a: "Woche 1 vom 29.10. bis 05.11.2026 auf der Boscia African Farm in der Trockensavanne zwischen Kalahari und Namib. Die optionale Woche 2 folgt vom 06. bis 11.11.2026 unterwegs in der Natur Namibias."
+      - q: "Was kostet die Teilnahme?"
+        a: "Woche 1: Prozessmoderation 1.725 € zzgl. MwSt., Unterkunft und Verpflegung für 7 Nächte 1.036 € zzgl. MwSt. Optionale Woche 2: Prozessmoderation 780 € zzgl. MwSt. plus Kostenumlage für Übernachtung und Mahlzeiten von ca. 500 €. Hinzu kommen An- und Abreise."
+      - q: "Ist die Anreise im Preis enthalten?"
+        a: "Nein. Flüge, Transfers und ggf. Verlängerungstage organisieren Sie selbst – wir geben Ihnen gern Hinweise zur Anreise."
+      - q: "Erhalte ich eine Teilnahmebescheinigung?"
+        a: "Ja, auf Wunsch: als berufliche Fortbildung mit Angaben zu Dauer (42 Stunden Woche 1, 24 Stunden Woche 2), Themenschwerpunkten und Lernzielen."
+  - type: faq
+    title: "Anmeldung"
+    items:
+      - q: "Wie melde ich mich an?"
+        a: "Über das Anfrageformular oder per E-Mail an info@retreat-namibia.com. Gern führen wir vorab ein persönliches Gespräch. Verbindlich wird die Anmeldung mit dem unterschriebenen Teilnehmervertrag."
+      - q: "Was passiert, wenn ich absagen muss?"
+        a: "Bis 60 Tage vor Beginn ist ein Rücktritt mit Erstattung von 50 % der Teilnahmegebühr möglich; danach durch Stellung eines Ersatzteilnehmers. Maßgeblich ist der Teilnehmervertrag."
+      - q: "Findet das Retreat sicher statt?"
+        a: "Woche 1 findet ab sechs, Woche 2 ab drei Teilnehmern statt. Wird die Mindestzahl nicht erreicht, erstatten wir bereits gezahlte Gebühren vollständig."
+  - type: cta
+    title: "Ihre Frage war nicht dabei?"
+    button: { label: "Anfrage senden", href: /kontakt }

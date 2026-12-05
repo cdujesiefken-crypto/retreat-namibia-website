@@ -1,0 +1,45 @@
+path: /impressum
+order: 90
+group: Rechtliches
+nav: Impressum
+title: "Impressum | Executive Retreat Namibia"
+description: "Impressum des Executive Retreat Namibia: gemeinsames Angebot von Jürgen Kugele (Berlin), Carsten Dujesiefken (Jesteburg) und Prof. Dr. Ulrich Michel (Berlin)."
+priority: 0.2
+h1: Impressum
+blocks:
+  - type: prose
+    body: |
+      ## Angaben gemäß § 5 DDG
+
+      Das Executive Retreat Namibia ist ein gemeinsames Angebot von:
+
+      **Jürgen Kugele**  
+      An der Rehwiese 11  
+      14129 Berlin
+
+      **Carsten Dujesiefken**  
+      Roybergschneise 18  
+      21266 Jesteburg
+
+      **Prof. Dr. Ulrich Michel**  
+      Winterfeldtstraße 56  
+      10781 Berlin
+
+      – gemeinsam verantwortlich für den Inhalt dieser Website –
+
+      ## Kontakt
+
+      E-Mail: [info@retreat-namibia.com](mailto:info@retreat-namibia.com)  
+      Telefon: +49 (0) 4183 7735381
+
+      ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
+
+      Jürgen Kugele, Carsten Dujesiefken und Prof. Dr. Ulrich Michel (Anschriften wie oben)
+
+      ## Verbraucherstreitbeilegung
+
+      Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+
+      ## Haftung für Inhalte und Links
+
+      Die Inhalte dieser Website wurden mit größter Sorgfalt erstellt. Für Richtigkeit, Vollständigkeit und Aktualität übernehmen wir keine Gewähr. Für Inhalte externer Websites sind ausschließlich deren Betreiber verantwortlich.

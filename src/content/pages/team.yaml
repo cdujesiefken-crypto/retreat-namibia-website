@@ -1,0 +1,53 @@
+path: /team
+order: 10
+group: Info
+nav: Team
+title: "Das Team: Kugele, Dujesiefken, Prof. Dr. Michel | Retreat Namibia"
+description: "Drei Perspektiven, ein Prozess: Jürgen Kugele (Psychoanalytiker), Carsten Dujesiefken (Unternehmer) und Prof. Dr. Ulrich Michel (Rechtsanwalt) leiten das Retreat."
+summary: "Profile der drei Coaches und Prozessmoderatoren Jürgen Kugele, Carsten Dujesiefken und Prof. Dr. Ulrich Michel."
+image: maenner-am-lagerfeuer-savanne
+pageType: AboutPage
+blocks:
+  - type: hero
+    image: maenner-am-lagerfeuer-savanne
+    size: medium
+    eyebrow: Unser Team
+    title: "Drei Perspektiven, ein gemeinsamer Prozess"
+    lead: "Das Retreat wird geleitet von einem Unternehmer, einem Psychoanalytiker sowie einem Rechtsanwalt und Mediator. Alle drei sind erfahrene Executive Coaches und Prozessmoderatoren – mit komplementären Perspektiven, einem gemeinsamen Koordinatensystem und einem gemeinsamen Verständnis von Selbstführung und Entwicklung."
+
+  - type: team
+    members:
+      - id: juergen-kugele
+        name: Jürgen Kugele
+        role: Psychoanalytiker, Organisationsberater, Executive- und Lehr-Coach
+        image: juergen-kugele
+        body: |
+          Jürgen Kugele ist als Psychoanalytiker, Organisationsberater, Executive- und Lehr-Coach ein erfahrener Begleiter durch innere – und seit vielen Jahren auch durch äußere – Wüsten dieser Welt.
+
+          Sein wissenschaftliches Interesse gilt der Erforschung meditativer Praktiken und mindfulness-basierter Konzepte in Transformationsprozessen von Individuen und Organisationen.
+
+          Das Da-Sein, die Präsenz, die Geistes-Gegenwart (Mindfulness) als Grundlage für bewusstes und wirksames Handeln betrachtet er als Achtsamkeitstrainer und Meditationslehrer auch für sich selbst seit vielen Jahren als beständige, tägliche Übung.
+        link: https://www.kugele.org
+      - id: carsten-dujesiefken
+        name: Carsten Dujesiefken
+        role: Unternehmer, Berater und Coach
+        image: carsten-dujesiefken
+        body: |
+          Carsten Dujesiefken begleitet Menschen in verantwortungsvollen Positionen bei der Bewältigung komplexer Veränderungsprozesse. Er setzt den Naturraum gezielt als Umfeld für Reflexion und Neuorientierung ein. Sein Ansatz verknüpft langjährige unternehmerische Erfahrung mit einem fundierten Verständnis für prozessuale Abläufe.
+
+          Die Schwerpunkte seiner Arbeit liegen in der Unterstützung von Unternehmern und Führungskräften in Phasen des Übergangs: die Bearbeitung existenzieller Fragestellungen, die Definition neuer Wertesysteme sowie die Begleitung bei der Abgabe operativer Verantwortung. Er verbindet als Berater und Coach die sachliche Ebene des Geschäfts mit der persönlichen Ebene der Entwicklung.
+        link: https://www.pure-blue.de
+      - id: ulrich-michel
+        name: Prof. Dr. Ulrich Michel
+        role: Rechtsanwalt, Wirtschaftsmediator, Prozessmoderator und Business Coach
+        image: ulrich-michel
+        body: |
+          Ulrich Michel hat sich in Beratung und Lehre an der Schnittstelle zwischen Recht und Psychologie einen Namen gemacht. Er berät Einzelpersonen, Teams und Organisationen in Projekten und Prozessen, die zugleich seine Expertise als Rechtsanwalt, Wirtschaftsmediator, Prozessmoderator und Business Coach erfordern.
+
+          Beispielhaft sind die Lösung komplexer Konflikte, schwierige Verhandlungen, persönliche und organisationale Veränderungsprozesse sowie die Beratung und Moderation von Nachfolgeprozessen in Familienunternehmen.
+        link: https://www.ulrichmichel.de
+
+  - type: cta
+    title: "Lernen Sie uns kennen"
+    body: "Gern sprechen wir vorab persönlich mit Ihnen – telefonisch oder per Video."
+    button: { label: "Vorgespräch anfragen", href: /kontakt }

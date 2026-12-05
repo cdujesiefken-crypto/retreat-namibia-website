@@ -1,0 +1,95 @@
+path: /programm
+order: 2
+group: Kern
+nav: Das Retreat
+title: "Konzept: Mindfulness & Selbstführung | Executive Retreat Namibia"
+description: "Konzept des Executive Retreat Namibia: vier Ebenen professioneller Wirksamkeit, Mindfulness als Grundlage, Gruppenprozesse, Coaching und Wüsten-Setting."
+summary: "Konzeptioneller Rahmen (vier Ebenen), Methodik, Setting auf der Boscia Farm und in der Wüste, Teilnehmerkreis und Begründung des Männer-Formats."
+image: spur-durch-die-duenen
+blocks:
+  - type: hero
+    image: spur-durch-die-duenen
+    size: medium
+    eyebrow: Das Retreat
+    title: "Mindfulness und Selbstführung als Grundlage professioneller Wirksamkeit"
+    lead: "Führung bedeutet, unter Unsicherheit und Komplexität Entscheidungen zu treffen und Verantwortung zu tragen. Die fachlichen Instrumente sind meist vorhanden – die eigentlichen Sollbruchstellen liegen woanders."
+
+  - type: text
+    eyebrow: Unser Anliegen
+    title: "Wirksame Führung beginnt in der Qualität der inneren Führung"
+    body: |
+      Die Sollbruchstellen professioneller Wirksamkeit liegen selten im Fachlichen. Sie liegen in **unbewussten inneren Dynamiken**, in der Überidentifikation mit Rolle und Mission, in Ego-Reaktivität unter Konflikt oder in eingeschränkter Perspektivenfähigkeit.
+
+      **Mindfulness** – verstanden als die Fähigkeit, innere Prozesse präzise wahrzunehmen, bewusst zu regulieren und zwischen Identifikation und Distanz zu navigieren – bildet die Grundlage dafür. Sie ermöglicht Klarheit im Denken, Stabilität im Handeln und einen verantwortlichen Umgang mit Beziehungen, Rolle, Macht und Einfluss.
+
+      Das Retreat schafft einen Arbeitsraum, in dem Führungskräfte jenseits ihrer gewohnten Systeme die Beziehung zu sich selbst, zu anderen und zu den Kontexten ihres Handelns reflektieren und entwickeln können.
+    image: tonschale-im-sand
+
+  - type: steps
+    tone: tint
+    eyebrow: Konzeptioneller Rahmen
+    title: "Ein Koordinatensystem mit vier Ebenen"
+    intro: "Mindfulness ermöglicht die bewusste Navigation zwischen diesen Ebenen – und zwischen den Qualitäten der Identifikation (Handlungskraft) und der Nicht-Identifikation (Perspektive)."
+    items:
+      - kicker: Selbstführung
+        title: Innere Welt
+        body: "Wahrnehmen und Regulieren innerer Prozesse: Gedanken, Emotionen, Identitätsmuster und Reaktionsdynamiken."
+      - kicker: Verstehen und Gestalten
+        title: Beziehung
+        body: "Gestaltung von Resonanz, Konflikt und Zusammenarbeit. Zentral ist das Verständnis des Unterschieds zwischen objektiver Wirklichkeit und subjektiver Wahrnehmung."
+      - kicker: Rolle und Verantwortung
+        title: System
+        body: "Reflexion von Rolle, Macht und Dynamiken in Organisationen und politischen Systemen."
+      - kicker: Gestaltung äußerer Rahmenbedingungen
+        title: Kontext
+        body: "Wirtschaftliche, finanzielle, organisatorische und strategische Faktoren, in denen Führung wirkt."
+
+  - type: cards
+    eyebrow: Methodik
+    title: "Wie wir arbeiten"
+    intro: "Für die gemeinsame wie auch die individuelle Entwicklungsarbeit kombinieren wir:"
+    columns: 3
+    items:
+      - title: Moderierte Gruppenprozesse
+        body: "Gemeinsame Arbeit an Themen, die alle Teilnehmer betreffen – mit klarer Struktur und Raum für Tiefe."
+      - title: Dyaden & Triaden
+        body: "Arbeit zu zweit und zu dritt: konzentriert, ehrlich und mit wechselnden Perspektiven."
+      - title: Strukturierte Reflexion
+        body: "Formate, die Erfahrungen in Erkenntnis und Erkenntnis in Entscheidungen übersetzen."
+      - title: Einzelcoachings
+        body: "Persönliche Begleitung durch die Coaches für individuelle Anliegen."
+      - title: Peer-Austausch
+        body: "Feedback unter Verantwortungsträgern – auf Augenhöhe und vertraulich."
+      - title: Stille & Natur
+        body: "Zeiten der Reduktion und Wahrnehmung in der Landschaft als Teil des Prozesses."
+
+  - type: cards
+    tone: dark
+    eyebrow: Setting
+    title: "Heraustreten aus gewohnten Kontexten"
+    intro: "Der Entwicklungsprozess setzt ein bewusstes Heraustreten aus beruflichen und privaten Routinen voraus. Die namibische Landschaft bietet dafür besondere Voraussetzungen: extreme Reduktion äußerer Reize, große räumliche Weite, Abstand zu gewohnten Systemen und Rollen – und Konzentration auf das Wesentliche."
+    columns: 2
+    items:
+      - kicker: Woche 1 · 29.10.–05.11.2026
+        title: "Boscia African Farm"
+        body: "In der Trockensavanne zwischen Kalahari und Namib: ein ausgesetzter und zugleich geschützter Rahmen („Safe Space“) für intensive moderierte Entwicklungsarbeit und Austausch – ca. 42 Stunden mit Impulsen und Reflexion."
+        image: weitblick-savanne-namibia
+      - kicker: Optionale Woche 2 · 06.–11.11.2026
+        title: "Vertiefung in der Wüste"
+        body: "Die Fortsetzung führt bewusst noch stärker in die Reduktion – unterwegs in der Natur Namibias. Rund vier Stunden moderierte Arbeit täglich, darüber hinaus individuelle Reflexion. Die geografische Isolation ermöglicht einen Perspektivwechsel, der zu Hause kaum erreichbar ist."
+        image: milchstrasse-ueber-duenen
+
+  - type: text
+    eyebrow: Teilnehmerkreis
+    title: "Warum dieses Retreat zunächst für Männer konzipiert ist"
+    image: maenner-am-lagerfeuer-savanne
+    imageSide: left
+    body: |
+      Das Retreat ist auf eine kleine Gruppe von Verantwortungsträgern aus Wirtschaft, Politik und Gesellschaft begrenzt. Die Teilnehmer bringen unterschiedliche Hintergründe mit, verbindet jedoch eine gemeinsame Erfahrung: die Verantwortung für Entscheidungen mit weitreichenden Folgen für Organisationen, Menschen und Systeme.
+
+      Selbstführung, Rollenidentifikation und professionelle Wirksamkeit betreffen selbstverständlich Menschen aller Geschlechter. In unserer Arbeit haben wir jedoch wiederholt beobachtet, dass viele Männer stark über ihre Funktion und ihre Wirksamkeit im Außen identifiziert sind. Ein geschlechterhomogener Rahmen schafft einen Arbeitsraum, in dem diese Dynamiken offener reflektiert werden können – **nicht als Abgrenzung, sondern als bewusst gestalteter Peer-Prozess.**
+
+  - type: cta
+    title: "Möchten Sie die vollständige Workshopbeschreibung lesen?"
+    body: "Alle Details zu Anliegen, Rahmen und Methodik finden Sie in unserer Workshopbeschreibung als PDF – oder fragen Sie uns direkt."
+    button: { label: "Workshopbeschreibung (PDF)", href: /files/executive-retreat-namibia-workshopbeschreibung.pdf }

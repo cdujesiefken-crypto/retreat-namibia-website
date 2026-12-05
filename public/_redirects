@@ -1,0 +1,16 @@
+# 301-Weiterleitungen alter Wix-URLs
+/home / 301
+/start / 301
+/index.html / 301
+/blank /datenschutz 301
+/blank-1 /barrierefreiheit 301
+/blank-2 /termine-und-preise 301
+/blank-3 /termine-und-preise 301
+/event-list / 301
+/event-details/* / 301
+/willkommen / 301
+/uber-uns /team 301
+/ueber-uns /team 301
+/über-uns /team 301
+/%C3%BCber-uns /team 301
+/kontakt-1 /kontakt 301

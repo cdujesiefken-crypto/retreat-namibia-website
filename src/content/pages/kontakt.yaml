@@ -1,0 +1,29 @@
+path: /kontakt
+order: 13
+group: Info
+nav: Kontakt
+title: "Kontakt & Anfrage | Executive Retreat Namibia"
+description: "Fragen zum Executive Retreat Namibia 2026, Unterlagen oder ein persönliches Vorgespräch: Schreiben Sie uns an info@retreat-namibia.com oder über das Formular."
+summary: "Anfrageformular und Kontaktdaten: info@retreat-namibia.com, +49 4183 7735381."
+image: fussspuren-im-sand
+pageType: ContactPage
+blocks:
+  - type: hero
+    image: fussspuren-im-sand
+    size: medium
+    eyebrow: Kontakt
+    title: "Der erste Schritt"
+    lead: "Kontaktieren Sie uns für weitere Informationen über das Retreat in Namibia. Wir freuen uns darauf, Ihre Fragen zu beantworten und Sie auf Ihrem Weg zu unterstützen."
+  - type: contact
+    eyebrow: Anfrage
+    title: "Schreiben Sie uns – vertraulich und unverbindlich"
+    intro: "Ob Unterlagen, Rückfragen oder ein persönliches Vorgespräch per Telefon oder Video: Wir melden uns in der Regel innerhalb von ein bis zwei Werktagen."
+    aside: |
+      **Executive Retreat Namibia**
+      Jürgen Kugele · Carsten Dujesiefken · Prof. Dr. Ulrich Michel
+
+      E-Mail: [info@retreat-namibia.com](mailto:info@retreat-namibia.com)
+      Telefon: [+49 (0) 4183 7735381](tel:+4941837735381)
+
+      [Workshopbeschreibung (PDF)](/files/executive-retreat-namibia-workshopbeschreibung.pdf)
+      [Teilnehmervertrag (DOCX)](/files/executive-retreat-namibia-teilnehmervertrag.docx)

@@ -1,0 +1,15 @@
+{
+ "iconBackground": "#f6efe4",
+ "images": [
+  { "src": "2733d3_4b992529747b4f67b726c93e7f0e7f30~mv2.png", "name": "weitblick-savanne-namibia", "alt": "Mann sitzt auf einem Felsen und blickt über die weite Savanne Namibias zu fernen Bergen", "position": "center" },
+  { "src": "2733d3_542ee253af1d4ddf8e9adbde7e179259~mv2.png", "name": "sternenhimmel-namibia", "alt": "Einzelne Person unter dem Sternenhimmel der Milchstraße in der namibischen Savanne", "position": "center" },
+  { "src": "2733d3_e7c9b323aa6d403d8372f3e329f787aa~mv2.png", "name": "maenner-am-lagerfeuer-savanne", "alt": "Gruppe von Männern im Gespräch am Lagerfeuer unter Akazien in der Abenddämmerung", "position": "center" },
+  { "src": "2733d3_0bd9630c601c439987b1938e186646b5~mv2.png", "name": "fussspuren-im-sand", "alt": "Fußspuren im roten Sand der Trockensavanne mit Akazien am Horizont", "position": "center" },
+  { "src": "2733d3_b00163db311049b0b99a628fef09da8c~mv2.png", "name": "spur-durch-die-duenen", "alt": "Spur eines Wanderers über einen Dünenkamm in der Wüste im warmen Abendlicht", "position": "center" },
+  { "src": "2733d3_8646ea6f9a9c459fa039248990995e51~mv2.png", "name": "milchstrasse-ueber-duenen", "alt": "Milchstraße über den Dünen der Wüste in der Dämmerung", "position": "center" },
+  { "src": "2733d3_1d695e232c914e32800749e113c66008~mv2.jpg", "name": "tonschale-im-sand", "alt": "Leere Tonschale im Wüstensand im Gegenlicht – Symbol für Reduktion und Offenheit", "position": "center" },
+  { "src": "2733d3_3fd5a7f9fd9147a8a207f781b3162d2f~mv2.jpg", "name": "juergen-kugele", "alt": "Porträt Jürgen Kugele, Psychoanalytiker und Executive Coach", "position": "top" },
+  { "src": "2733d3_299fb9ed230a46dbbc6436fefc713d83~mv2.jpg", "name": "carsten-dujesiefken", "alt": "Porträt Carsten Dujesiefken, Unternehmer, Berater und Coach", "position": "top", "max": 2000 },
+  { "src": "2733d3_21c67ae7da1343fbad424d8831eaf72f~mv2.jpg", "name": "ulrich-michel", "alt": "Porträt Prof. Dr. Ulrich Michel, Rechtsanwalt, Mediator und Coach", "position": "top" }
+ ]
+}
